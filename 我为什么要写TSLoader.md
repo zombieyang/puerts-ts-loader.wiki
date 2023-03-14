@@ -5,6 +5,7 @@
 
 这两个部分并不难学，网上资料也很多。但对于PuerTS服务的主要用户：游戏开发者来说，多少有些陌生，必然会带来一些学习成本与踩坑的可能性。除此之外，因为Unity对于TS来说也是一个新环境，Unity与TS的结合、Unity与NodeJS的结合，都会产生许多问题。我总结了一些如下：
 
+1. debugpath是什么？怎么用？
 1. ESM和CommonJS有什么区别？webpack/tsconfig里该如何配置？
 2. source-map怎么支持？
 3. 如何在console处实现点击ts路径跳转？
