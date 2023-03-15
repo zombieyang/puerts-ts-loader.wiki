@@ -27,7 +27,7 @@
 如果每个包使用的结构不一样，其理解成本与维护成本的增长是很头痛的。
 
 ## TSLoader做了什么
-首先，为了解决上述问题，TSLoader提供的是一个**仅Editor下**的Loader。使用该Loader时，你可以直接`ExecuteModule`或者`import`ts文件，TSLoader会实时帮你执行TS编译。
+首先，为了解决上述问题，TSLoader提供的是一个**仅Editor下**的Loader。使用该Loader时，你可以直接`ExecuteModule`或者`import`**TS**文件，TSLoader会实时帮你执行TS编译。
 
 其次，TSLoader还提供一套在Assets下存放ts的标准，TSLoader将每个`tsconfig.json`视为一个类似`.asmdef`的角色，将附近的ts组织起来。使用者可以直接使用TS文件相对于tsconfig的路径加载它们。如`.asmdef`一样，TSLoader会自动搜寻Assets下的所有`tsconfig`，并且你也可以额外给这个搜寻列表添加外部tsconfig。
 
@@ -35,3 +35,8 @@
 
 ## TSLoader使用
 TSLoader目前代码和指引都在github上。puerts-webgl也已经实装了该TSLoader，欢迎大家使用。
+
+## 为什么不合入主包
+前面说了，TSLoader其中一个使命是为第三方模块铺路，因此它本身就率先以第三方模块的形式出现。
+
+其次，暂时不合入主包可以保持它迭代的速度。
